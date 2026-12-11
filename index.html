@@ -350,7 +350,7 @@
 
     const hasAudio = BOOK_PAGES.some((p) => Boolean(p.audio));
     const sealChar = BOOK_META.seal || BOOK_META.title.slice(0, 1) || '书';
-    document.title = `${BOOK_META.title} · 3D 立体有声绘本`;
+    document.title = `${BOOK_META.title} · 儿童立体有声绘本`;
     document.getElementById('ui-seal').textContent = sealChar;
     document.getElementById('loader-seal').textContent = sealChar;
     document.getElementById('ui-book-title').textContent = BOOK_META.title;
