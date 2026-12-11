@@ -1,0 +1,20 @@
+# 验收截图与临时产物
+outputs/
+*.log
+narr_gen.log
+
+# 音频合成中间文件
+assets/audio/_*
+assets/audio/_cache/
+assets/audio/_tmp/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+
+# 依赖
+node_modules/

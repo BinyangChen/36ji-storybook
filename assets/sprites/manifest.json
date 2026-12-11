@@ -1,0 +1,137 @@
+{
+  "city-gate": {
+    "file": "./assets/sprites/city-gate.png",
+    "width": 400,
+    "height": 365
+  },
+  "army-tent": {
+    "file": "./assets/sprites/army-tent.png",
+    "width": 367,
+    "height": 320
+  },
+  "war-junk": {
+    "file": "./assets/sprites/war-junk.png",
+    "width": 410,
+    "height": 355
+  },
+  "pine-tree": {
+    "file": "./assets/sprites/pine-tree.png",
+    "width": 217,
+    "height": 439
+  },
+  "stone-bridge": {
+    "file": "./assets/sprites/stone-bridge.png",
+    "width": 424,
+    "height": 217
+  },
+  "rock-cluster": {
+    "file": "./assets/sprites/rock-cluster.png",
+    "width": 392,
+    "height": 286
+  },
+  "army-banner": {
+    "file": "./assets/sprites/army-banner.png",
+    "width": 197,
+    "height": 395
+  },
+  "watchtower": {
+    "file": "./assets/sprites/watchtower.png",
+    "width": 264,
+    "height": 399
+  },
+  "pavilion": {
+    "file": "./assets/sprites/pavilion.png",
+    "width": 348,
+    "height": 268
+  },
+  "sui-general": {
+    "file": "./assets/sprites/sui-general.png",
+    "width": 224,
+    "height": 400
+  },
+  "sun-bin": {
+    "file": "./assets/sprites/sun-bin.png",
+    "width": 206,
+    "height": 400
+  },
+  "qi-general": {
+    "file": "./assets/sprites/qi-general.png",
+    "width": 209,
+    "height": 400
+  },
+  "wei-general": {
+    "file": "./assets/sprites/wei-general.png",
+    "width": 198,
+    "height": 400
+  },
+  "tang-general": {
+    "file": "./assets/sprites/tang-general.png",
+    "width": 209,
+    "height": 400
+  },
+  "soldier-spear": {
+    "file": "./assets/sprites/soldier-spear.png",
+    "width": 210,
+    "height": 400
+  },
+  "soldier-shield": {
+    "file": "./assets/sprites/soldier-shield.png",
+    "width": 210,
+    "height": 400
+  },
+  "scout": {
+    "file": "./assets/sprites/scout.png",
+    "width": 213,
+    "height": 400
+  },
+  "attendant": {
+    "file": "./assets/sprites/attendant.png",
+    "width": 156,
+    "height": 400
+  },
+  "tower-ship": {
+    "file": "./assets/sprites/tower-ship.png",
+    "width": 424,
+    "height": 373
+  },
+  "palisade": {
+    "file": "./assets/sprites/palisade.png",
+    "width": 407,
+    "height": 216
+  },
+  "dock": {
+    "file": "./assets/sprites/dock.png",
+    "width": 397,
+    "height": 261
+  },
+  "arrow-tower": {
+    "file": "./assets/sprites/arrow-tower.png",
+    "width": 309,
+    "height": 342
+  },
+  "beacon-tower": {
+    "file": "./assets/sprites/beacon-tower.png",
+    "width": 346,
+    "height": 392
+  },
+  "command-tent": {
+    "file": "./assets/sprites/command-tent.png",
+    "width": 436,
+    "height": 367
+  },
+  "wall-section": {
+    "file": "./assets/sprites/wall-section.png",
+    "width": 319,
+    "height": 283
+  },
+  "siege-ladder": {
+    "file": "./assets/sprites/siege-ladder.png",
+    "width": 391,
+    "height": 351
+  },
+  "pass-gate": {
+    "file": "./assets/sprites/pass-gate.png",
+    "width": 433,
+    "height": 343
+  }
+}
